@@ -1,0 +1,133 @@
+.logo{
+    height:80px;
+    width:130px;
+
+}
+
+.storelogo{
+    height:30px;
+    width:30px;
+    border:none;
+    
+} 
+
+.header{
+    font-size: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.menubutton{
+    border:none;
+    background-color: white;
+    font-size: large;
+    justify-content: space-between;
+}
+
+.mainlogin{
+    color: black;
+    height:40px;
+    width:120px;
+    margin:40px;
+    border: solid;
+    border-color: rgb(26, 157, 26);
+    border-radius: 5%;
+    font-size: large;
+    
+}
+
+.mainsignup{
+    color: white;
+    height:40px;
+    width:120px;
+    margin:40px;
+    border: solid;
+    border-color: rgb(26, 157, 26);
+    border-radius: 5%;
+    background-color:rgb(26, 157, 26) ;
+    font-size: large;
+    
+}
+
+.holder{
+    background-color: rgb(238, 229, 217);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    
+    padding:10px 15px 10px 15px;
+ } 
+
+
+
+img{
+    width:400px;
+    height:500px;
+    margin: 40ppx 0px 40px 0px
+}
+
+span{
+    color:red;
+}
+.form{
+    background-color: white;
+    justify-content: center;
+    height:600px;
+    width: 400px;
+    
+    padding: 30px;
+    font-size: 20px;
+} 
+.name{
+    height:50px;
+    width:300px;
+    margin:20px;
+    
+}
+.password{
+    height:50px;
+    width:300px;
+    margin:20px;
+}
+
+.login{
+    background-color: rgb(26, 157, 26);
+    height:50px;
+    width:300px;
+    margin:40px;
+    border: none;
+    border-radius: 5%;
+    color: white;
+}
+.title{
+    font:bold;
+}
+
+.Facebook{
+    height:40px;
+    width: 150px;
+    border-color: rgb(92, 92, 216);
+    background-color: white;
+    color: rgb(92, 92, 216);
+}
+
+.Google{
+    height:40px;
+    width: 150px;
+    border-color: rgb(212, 59, 59);
+    background-color: white;
+    color: rgb(212, 59, 59); 
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    margin:30px;
+}
+
+p{
+    display: flex;
+    justify-content: center;
+}
